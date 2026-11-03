@@ -2,7 +2,7 @@
 
 Source files for my academic website: [santanusoe.github.io](https://santanusoe.github.io/).
 
-The website presents my research, publications, teaching experience, talks, and academic activities.
+The website presents my research, publications, talks, and academic activities.
 
 ## Local development
 
